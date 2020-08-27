@@ -1,0 +1,1 @@
+This project is a mini full-stack data-driven one. It utilizes a database using sequelize that works hand in hand with express. The project is a Reading list app that keeps track of some books you might be interested in.
